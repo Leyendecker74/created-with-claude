@@ -1,0 +1,30 @@
+- id: prev_page
+  translation: "← Vorheriger Post"
+- id: next_page
+  translation: "Nächster Post →"
+- id: read_time
+  translation:
+    one: "1 Minute"
+    other: "{{ .Count }} Minuten"
+- id: toc
+  translation: "Inhaltsverzeichnis"
+- id: on_this_page
+  translation: "Auf dieser Seite"
+- id: search_placeholder
+  translation: "Suchen..."
+- id: search_results_count
+  translation:
+    one: "1 Ergebnis"
+    other: "{{ .Count }} Ergebnisse"
+- id: search_no_results
+  translation: "Keine Ergebnisse"
+- id: tags
+  translation: "Tags"
+- id: categories
+  translation: "Kategorien"
+- id: edit_post
+  translation: "Bearbeiten"
+- id: words
+  translation:
+    one: "1 Wort"
+    other: "{{ .Count }} Wörter"

@@ -1,0 +1,78 @@
+baseURL: 'https://leyendecker74.github.io/created-with-claude/'
+title: 'Created with Claude'
+theme: PaperMod
+
+defaultContentLanguage: de
+defaultContentLanguageInSubdir: false
+
+languages:
+  de:
+    languageName: Deutsch
+    weight: 1
+    contentDir: content/de
+    title: Created with Claude
+    params:
+      description: "Projekte die ich mit Claude Code gebaut habe — mit Anleitungen zum Nachmachen."
+      homeInfoParams:
+        Title: "Hallo, ich bin Christian"
+        Content: >
+          Ich bin Fotograf und KI-Anwender. Auf diesem Blog zeige ich Projekte,
+          die ich mit Claude Code gebaut habe — und wie du sie selbst nachmachen kannst.
+    menu:
+      main:
+        - name: Posts
+          url: /posts/
+          weight: 10
+        - name: Suche
+          url: /search/
+          weight: 20
+  en:
+    languageName: English
+    weight: 2
+    contentDir: content/en
+    title: Created with Claude
+    params:
+      description: "Projects I built with Claude Code — with step-by-step guides to replicate them."
+      homeInfoParams:
+        Title: "Hi, I'm Christian"
+        Content: >
+          I'm a photographer and AI user. On this blog I share projects I've built
+          with Claude Code — and how you can replicate them yourself.
+    menu:
+      main:
+        - name: Posts
+          url: /en/posts/
+          weight: 10
+        - name: Search
+          url: /en/search/
+          weight: 20
+
+params:
+  env: production
+  author: Christian
+  defaultTheme: auto
+  disableThemeToggle: false
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: false
+  UseHugoToc: true
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  comments: false
+  hidemeta: false
+  hideSummary: false
+  showtoc: false
+  tocopen: false
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+minify:
+  disableJSON: true
