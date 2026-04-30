@@ -1,27 +1,45 @@
 ---
-title: "Hallo Welt — Mein erster Post"
+title: "52 Jahre alt, Tischler von Beruf — und ich baue jetzt KI-Tools"
 date: 2026-04-26
 draft: false
-tags: ["claude-code", "meta"]
-description: "Der erste Post auf 'Created with Claude' — was dieser Blog ist und was dich erwartet."
+tags: ["claude-code", "meta", "über-mich"]
+description: "Wer ich bin, warum es diesen Blog gibt, und was dich hier erwartet."
 ---
 
-Willkommen auf **Created with Claude** — meinem Blog über Projekte, die ich mit Claude Code gebaut habe.
+Kurze Vorstellung: Ich heiße Christian. Gelernter Tischler, 52 Jahre alt, Mac-User seit Jahren, und seit einiger Zeit beschäftige ich mich intensiv mit KI.
 
-## Was ist Claude Code?
+Kein Informatikstudium. Kein Coding-Bootcamp. Nur echtes Interesse und ein Terminal das ich inzwischen deutlich öfter offen habe als früher.
 
-Claude Code ist ein KI-Assistent im Terminal, der Code schreibt, Dateien organisiert und komplexe Aufgaben erledigt — auch wenn man selbst kein Entwickler ist.
+---
 
-## Was zeige ich hier?
+## Warum dieser Blog?
 
-Auf diesem Blog dokumentiere ich Projekte, die ich mit Claude Code umgesetzt habe. Jeder Post enthält:
+Ich baue Dinge mit Claude Code — und viele davon sind praktisch, nützlich, und gar nicht so schwer umzusetzen. Trotzdem findet man online kaum Anleitungen von jemandem der **kein Entwickler** ist.
 
-- **Was wurde gebaut** — das fertige Ergebnis
-- **Wie es funktioniert** — eine einfache Erklärung
-- **Wie du es nachmachen kannst** — Schritt für Schritt
+Die meisten Tech-Blogs sind von Entwicklern für Entwickler geschrieben. Das ist gut — aber es ist nicht das was ich gesucht habe.
 
-## Wer bin ich?
+Ich wollte wissen: Was kann ich als Nicht-Entwickler damit bauen? Wie weit komme ich? Was sind die Grenzen?
 
-Ich bin Fotograf und KI-Anwender. Kein Entwickler. Trotzdem kann ich mit Claude Code komplexe Aufgaben automatisieren und eigene Tools bauen.
+Dieser Blog ist die Antwort auf diese Fragen — dokumentiert während ich sie herausfinde.
 
-Das ist die Hauptaussage dieses Blogs: **Du brauchst keine Programmierkenntnisse.**
+---
+
+## Was ich hier zeige
+
+Jeder Post auf diesem Blog hat dasselbe Muster:
+
+- **Das Projekt** — was wurde gebaut, warum, was bringt es
+- **Wie es funktioniert** — einfach erklärt, ohne Fachchinesisch
+- **Wie du es nachmachen kannst** — Schritt für Schritt, kopierfertig
+
+Kein Marketing. Keine Theorie. Nur Projekte die ich selbst gebaut habe.
+
+---
+
+## Was dich hier erwartet
+
+Ich komme aus dem Handwerk. Und das Handwerk hat mir eine Denke mitgegeben die sich auch im Umgang mit KI bewährt: erst verstehen was gebraucht wird, dann das richtige Werkzeug wählen, dann sauber ausführen.
+
+Claude Code ist mein Werkzeug. Dieser Blog ist mein Meisterstück.
+
+Schau einfach in die Posts.

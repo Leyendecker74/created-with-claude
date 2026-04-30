@@ -1,126 +1,177 @@
 ---
-title: "Claude Code Masterclass — wie alles begann"
+title: "Vom Tischler zum Terminal-Nutzer — wie ich mit Claude Code angefangen habe"
 date: 2026-04-10
 draft: false
 tags: ["claude-code", "masterclass", "installation", "anfänger"]
-description: "Ich habe die Claude Code Masterclass von Everlast gekauft, mehrfach durchgearbeitet — und hier ist was ich gelernt habe. Plus: So installierst du Claude Code auf Mac und PC."
-cover:
-  image: ""
-  alt: ""
+description: "Ich habe mir die Claude Code Masterclass von Everlast gekauft, mehrfach durchgearbeitet — und hier ist was ich mitgenommen habe. Plus die Installationsanleitung für Mac und PC."
 ---
 
-Am 10. April 2026 habe ich die **Claude Code Masterclass von Everlast** gekauft. Das war der Startschuss für diesen Blog.
+{{< rawhtml >}}
+<!-- [LAYOUT: Hero Section] -->
+{{< /rawhtml >}}
 
-## Warum ich mir die Masterclass geholt habe
+Ich bin 52 Jahre alt, gelernter Tischler, und sitze seit einigen Monaten regelmäßig im Terminal meines Macs. Wie kam es dazu?
 
-Ich bin Fotograf — kein Entwickler. Ich hatte Claude schon eine Weile im Browser genutzt, aber das Gefühl nicht losgelassen, dass da noch mehr drin steckt. Ein Freund hat mir erzählt, dass Claude Code direkt im Terminal läuft und dort viel mächtiger ist. Das hat mich neugierig gemacht.
+Kurze Version: Claude Code. Längere Version: lies weiter.
 
-Die Masterclass von Everlast war genau das Richtige: Kein Fachchinesisch, klarer Aufbau, echte Beispiele.
+---
 
-## Was ich aus der Masterclass mitgenommen habe
+## Der Moment vor dem Kauf
 
-Ich habe sie nicht einmal, sondern **mehrmals** durchgearbeitet. Beim ersten Mal habe ich vieles nur halb verstanden. Beim zweiten Mal hat es klick gemacht. Beim dritten Mal habe ich angefangen, eigene Projekte umzusetzen.
+Ich hatte Claude schon eine Weile im Browser benutzt. Chat hier, Frage dort. Nützlich — aber irgendwie begrenzt. Dann habe ich angefangen, Videos von Everlast zu schauen. Gut erklärt, klarer Aufbau. Ich habe mehrere davon durchgeschaut und gemerkt: Hier steckt mehr drin.
 
-Die wichtigsten Erkenntnisse:
+Der Knackpunkt kam, als ich verstanden habe, dass Claude Code direkt im Terminal läuft — und dort ein komplett anderes Werkzeug ist als der Browser-Chat.
 
-- Claude Code ist kein Chat — es ist ein **Werkzeug im Terminal**
-- Man muss nicht programmieren können — man muss nur klar beschreiben können
-- Der Kontext ist entscheidend: Je mehr ich Claude über mein Projekt erkläre, desto besser das Ergebnis
-- Kleine Schritte schlagen große Sprünge: lieber einen klaren Schritt nach dem anderen
+{{< rawhtml >}}
+<!-- [LAYOUT: Callout-Box "Wichtig"] -->
+{{< /rawhtml >}}
 
-## Und dann?
+> **Der Unterschied:** Im Browser stellst du Fragen. Im Terminal gibst du Aufgaben. Claude Code liest deine Dateien, schreibt Code, führt Befehle aus — direkt in deinem Projekt. Das ist kein Chat mehr. Das ist ein Werkzeug.
 
-Dieser Blog ist das Ergebnis. Ich dokumentiere hier alles, was ich mit Claude Code baue — mit vollständiger Anleitung, damit du es nachmachen kannst.
+Für diesen Schritt wollte ich kein Trial-and-Error. Ich wollte ein solides Fundament. Also habe ich die **Claude Code Masterclass von Everlast** gekauft.
 
-Du brauchst dafür keine Programmierkenntnisse. Versprochen.
+---
+
+## Was die Masterclass gebracht hat
+
+Ich habe sie nicht einmal durchgearbeitet. Ich habe sie **dreimal** durchgearbeitet.
+
+Beim ersten Durchgang habe ich vieles mitgeschrieben und vieles nicht verstanden. Beim zweiten Mal hat es angefangen zu klicken. Beim dritten Mal habe ich aufgehört, Notizen zu machen — und angefangen, eigene Projekte umzusetzen.
+
+{{< rawhtml >}}
+<!-- [LAYOUT: Tech-Stack-Grid / Sidebar Card] -->
+{{< /rawhtml >}}
+
+**Was ich konkret gelernt habe:**
+
+| Thema | Was es bedeutet |
+|---|---|
+| Kontext-Management | Je mehr du Claude über dein Projekt erklärst, desto besser das Ergebnis |
+| Prompting im Terminal | Aufgaben statt Fragen — Claude Code denkt in Schritten, nicht in Antworten |
+| Projektstruktur | Wie man Ordner und Dateien so anlegt, dass Claude Code effizient arbeiten kann |
+| CLAUDE.md | Die "Bedienungsanleitung" für dein Projekt — Claude liest sie bei jedem Start |
+
+Das klingt technisch. Ist es aber nicht. Es ist eher wie einem sehr fähigen Mitarbeiter zu erklären, wie dein Betrieb funktioniert.
+
+---
+
+## Warum das auch für Nicht-Entwickler funktioniert
+
+Ich kann nicht programmieren. Ich habe nie programmiert. Ich verstehe was Variablen und Schleifen sind — aber ich schreibe keinen Code.
+
+Trotzdem baue ich mit Claude Code funktionierende Tools. Dieser Blog zum Beispiel. Automatisierungen. Skripte die mir Arbeit abnehmen.
+
+Das Handwerk hat mir dabei geholfen — nicht das Programmieren. Als Tischler lernst du: erst verstehen was gebaut werden soll, dann das richtige Werkzeug wählen, dann sauber ausführen. Genauso funktioniert Claude Code.
+
+{{< rawhtml >}}
+<!-- [LAYOUT: Callout-Box "Pro-Tipp"] -->
+{{< /rawhtml >}}
+
+> **Pro-Tipp:** Beschreibe Claude Code was du erreichen willst — nicht wie. "Erstelle mir eine CSV-Datei mit allen Bildern aus diesem Ordner" funktioniert. "Schreibe eine Python-Funktion die os.listdir verwendet und..." macht das unnötig kompliziert.
 
 ---
 
 ## Anleitung: Claude Code auf dem Mac installieren
 
-### Schritt 1: Homebrew installieren
+{{< rawhtml >}}
+<!-- [LAYOUT: Nummerierte Schritt-für-Schritt Sektion] -->
+{{< /rawhtml >}}
 
-Homebrew ist ein Hilfsprogramm, das die Installation von anderen Programmen vereinfacht. Öffne das Terminal (zu finden unter Programme → Dienstprogramme → Terminal) und füge diesen Befehl ein:
+### Schritt 1 — Homebrew installieren
+
+Homebrew ist ein Paketverwaltungsprogramm für den Mac. Einfach gesagt: es macht die Installation anderer Programme mit einem Befehl möglich. Öffne das Terminal (Programme → Dienstprogramme → Terminal) und füge ein:
 
 ```bash
+# Homebrew installieren — einmal ausführen, dann nie wieder anfassen
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-Bestätige mit Enter und folge den Anweisungen. Das dauert ein paar Minuten.
+Das dauert ein paar Minuten. Einfach laufen lassen.
 
-### Schritt 2: Node.js installieren
+### Schritt 2 — Node.js installieren
 
-Claude Code läuft auf Basis von Node.js. Mit Homebrew ist die Installation einfach:
+Claude Code braucht Node.js als Basis. Mit Homebrew geht das in einer Zeile:
 
 ```bash
 brew install node
-```
 
-Prüfen ob es geklappt hat:
-
-```bash
+# Prüfen ob es geklappt hat
 node --version
+# Ausgabe sollte so aussehen: v22.x.x
 ```
 
-Du solltest eine Versionsnummer sehen, z.B. `v22.0.0`.
+{{< rawhtml >}}
+<!-- [LAYOUT: Callout-Box "Stolperfalle"] -->
+{{< /rawhtml >}}
 
-### Schritt 3: Claude Code installieren
+> **Stolperfalle:** Manche Macs haben Node.js schon installiert — aber in einer alten Version. Falls `node --version` eine Zahl unter 18 zeigt, einfach `brew upgrade node` ausführen.
+
+### Schritt 3 — Claude Code installieren
 
 ```bash
 npm install -g @anthropic-ai/claude-code
 ```
 
-### Schritt 4: Claude Code starten
+### Schritt 4 — Starten
 
 ```bash
 claude
 ```
 
-Beim ersten Start wirst du nach deinem **Anthropic API-Key** gefragt. Den bekommst du auf [console.anthropic.com](https://console.anthropic.com) — dort musst du ein Konto anlegen und einen Key erstellen.
+Beim ersten Start fragt Claude Code nach einem **API-Key von Anthropic**. Den bekommst du auf [console.anthropic.com](https://console.anthropic.com) — Konto anlegen, Key erstellen, einfügen. Fertig.
 
-Fertig. Du bist drin.
+{{< rawhtml >}}
+<!-- [LAYOUT: Callout-Box "Kosten"] -->
+{{< /rawhtml >}}
+
+> **Was kostet das?** Die Installation ist kostenlos. Der API-Key wird nach Nutzung abgerechnet. Für den Einstieg und normale Nutzung rechne mit 5–15 € pro Monat — je nachdem wie intensiv du arbeitest.
 
 ---
 
 ## Anleitung: Claude Code auf dem PC (Windows) installieren
 
-### Schritt 1: Node.js installieren
+{{< rawhtml >}}
+<!-- [LAYOUT: Nummerierte Schritt-für-Schritt Sektion] -->
+{{< /rawhtml >}}
 
-Gehe auf [nodejs.org](https://nodejs.org) und lade die **LTS-Version** herunter (der linke grüne Button). Führe den Installer aus und klicke dich durch — alles auf Standard lassen.
+### Schritt 1 — Node.js installieren
 
-Prüfen ob es geklappt hat: Öffne die **Eingabeaufforderung** (Windows-Taste → „cmd" eingeben → Enter) und tippe:
+Gehe auf [nodejs.org](https://nodejs.org) und lade die **LTS-Version** herunter (der linke Button). Den Installer ausführen, alles auf Standard lassen, durchklicken.
+
+Prüfen ob es funktioniert hat: Windows-Taste drücken, `cmd` eingeben, Enter. Im schwarzen Fenster:
 
 ```
 node --version
 ```
 
-Du solltest eine Versionsnummer sehen.
+Du siehst eine Versionsnummer? Gut. Weiter.
 
-### Schritt 2: Claude Code installieren
+### Schritt 2 — Claude Code installieren
 
-In der Eingabeaufforderung:
+Im selben schwarzen Fenster (Eingabeaufforderung):
 
 ```
 npm install -g @anthropic-ai/claude-code
 ```
 
-### Schritt 3: Claude Code starten
+{{< rawhtml >}}
+<!-- [LAYOUT: Callout-Box "Stolperfalle Windows"] -->
+{{< /rawhtml >}}
+
+> **Stolperfalle Windows:** Falls eine Fehlermeldung über "Ausführungsrichtlinien" erscheint, öffne die Eingabeaufforderung als Administrator (Rechtsklick → Als Administrator ausführen) und führe zuerst aus: `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`
+
+### Schritt 3 — Starten
 
 ```
 claude
 ```
 
-Beim ersten Start wirst du nach deinem **Anthropic API-Key** gefragt. Den bekommst du auf [console.anthropic.com](https://console.anthropic.com).
+API-Key eingeben — fertig. Du bist drin.
 
 ---
 
-## Häufige Fragen
+## Was jetzt?
 
-**Kostet Claude Code etwas?**
-Die Installation ist kostenlos. Du brauchst aber einen Anthropic API-Key — der wird nach Nutzung abgerechnet. Für den Einstieg reichen wenige Euro pro Monat.
+Dieser Blog zeigt Schritt für Schritt was ich mit Claude Code baue. Ohne Programmierkenntnisse. Mit Anleitungen zum Nachmachen.
 
-**Muss ich programmieren können?**
-Nein. Du beschreibst auf Deutsch (oder Englisch) was du möchtest — Claude Code erledigt den Rest.
-
-**Was kann ich damit bauen?**
-Genau das zeige ich auf diesem Blog. Schau einfach in die anderen Posts.
+Du brauchst keinen Kurs dafür — aber ich empfehle ihn trotzdem. Nicht weil er Pflicht ist, sondern weil er den Einstieg ins Terminal deutlich angenehmer macht.
