@@ -1,0 +1,219 @@
+/* ===== CREATED WITH CLAUDE — TERMINAL DARK THEME ===== */
+
+/* Force dark background */
+:root {
+  --theme: #0d0d0d;
+  --entry: #111111;
+  --primary: rgba(224, 224, 224, 0.84);
+  --secondary: rgba(136, 136, 136, 0.84);
+  --tertiary: #1a1a1a;
+  --content: rgba(224, 224, 224, 0.84);
+  --code-block-bg: #0d0d0d;
+  --code-bg: #1a1a1a;
+  --border: #222222;
+}
+
+body {
+  background: #0d0d0d;
+}
+
+/* Logo — monospace terminal style */
+.logo a {
+  font-family: 'Courier New', Courier, monospace !important;
+  color: #00ff88 !important;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  font-size: 1rem;
+}
+
+/* Nav links */
+.nav a {
+  color: #555555;
+}
+.nav a:hover {
+  color: #00ff88;
+}
+
+/* Header / Nav bar */
+header {
+  background: #111111;
+  border-bottom: 1px solid #222222;
+}
+
+/* Links — green accent */
+a {
+  color: #00ff88;
+}
+a:hover {
+  color: #00cc6e;
+}
+
+/* Post titles */
+.post-title a,
+h1, h2, h3 {
+  color: #e0e0e0;
+}
+
+/* Post entry cards */
+.post-entry {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+.post-entry:hover {
+  background: #131313;
+  border-color: #00ff8840;
+}
+
+/* Tags / chips */
+.post-tags a,
+.terms-tags a {
+  background: #001a0d !important;
+  color: #00ff88 !important;
+  border: 1px solid #00ff8840 !important;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.75rem;
+  padding: 3px 10px;
+}
+.post-tags a:hover,
+.terms-tags a:hover {
+  background: #003320 !important;
+  border-color: #00ff88 !important;
+}
+
+/* Code blocks — terminal style */
+.highlight {
+  background: #0d0d0d !important;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+pre {
+  background: #0d0d0d !important;
+}
+
+code {
+  background: #1a1a1a;
+  color: #00ff88;
+  font-family: 'Courier New', Courier, monospace;
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-size: 0.85em;
+}
+
+/* Inline code */
+p code, li code {
+  background: #1a1a1a;
+  color: #00ff88;
+  border: 1px solid #222;
+}
+
+/* Post meta (date, reading time) */
+.post-meta,
+.post-meta span {
+  color: #444444;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.75rem;
+}
+
+/* Separator dots in meta */
+.post-meta .separator {
+  color: #333333;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  color: #444444;
+}
+.breadcrumbs a {
+  color: #555555;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #1a1a1a;
+  color: #333333;
+}
+footer a {
+  color: #444444;
+}
+
+/* Home info panel */
+.home-info-container {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.home-info-container .title {
+  color: #e0e0e0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff8840;
+}
+
+/* Selection */
+::selection {
+  background: #00ff8820;
+  color: #00ff88;
+}
+
+/* Search */
+#searchInput {
+  background: #111111;
+  border: 1px solid #222222;
+  color: #e0e0e0;
+}
+#searchInput:focus {
+  border-color: #00ff88;
+  outline: none;
+  box-shadow: 0 0 0 2px #00ff8820;
+}
+
+/* Pagination */
+.pagination .page-link {
+  background: #111111;
+  border: 1px solid #222222;
+  color: #888888;
+}
+.pagination .page-link:hover {
+  border-color: #00ff88;
+  color: #00ff88;
+}
+
+/* Table of contents */
+.toc {
+  background: #111111;
+  border: 1px solid #222222;
+  border-radius: 8px;
+}
+
+/* Blockquote */
+blockquote {
+  border-left: 3px solid #00ff88;
+  background: #111111;
+  padding: 1rem 1.5rem;
+  border-radius: 0 8px 8px 0;
+}
+
+/* HR */
+hr {
+  border-color: #1a1a1a;
+}
