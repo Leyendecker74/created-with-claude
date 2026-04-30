@@ -1,45 +1,43 @@
 ---
-title: "52 Jahre alt, Tischler von Beruf — und ich baue jetzt KI-Tools"
+title: "Tischler, 52, baut KI-Tools — ohne Programmieren"
 date: 2026-04-26
 draft: false
 tags: ["claude-code", "meta", "über-mich"]
-description: "Wer ich bin, warum es diesen Blog gibt, und was dich hier erwartet."
+description: "Warum ein gelernter Tischler einen Blog über Claude Code schreibt — und was du hier mitnehmen kannst."
 ---
 
-Kurze Vorstellung: Ich heiße Christian. Gelernter Tischler, 52 Jahre alt, Mac-User seit Jahren, und seit einiger Zeit beschäftige ich mich intensiv mit KI.
+Mein Terminal ist seit Monaten länger offen als mein E-Mail-Programm. Das hätte ich vor einem Jahr nicht gedacht.
 
-Kein Informatikstudium. Kein Coding-Bootcamp. Nur echtes Interesse und ein Terminal das ich inzwischen deutlich öfter offen habe als früher.
+Ich heiße Christian, bin 52, gelernter Tischler. Kein Studium, kein Bootcamp. Trotzdem baue ich inzwischen mit Claude Code eigene kleine Tools — und genau darum geht es hier.
 
 ---
 
 ## Warum dieser Blog?
 
-Ich baue Dinge mit Claude Code — und viele davon sind praktisch, nützlich, und gar nicht so schwer umzusetzen. Trotzdem findet man online kaum Anleitungen von jemandem der **kein Entwickler** ist.
+Ich habe lange nach Anleitungen gesucht, die nicht von Entwicklern für Entwickler geschrieben sind. Es gibt sie — aber wenige. Die meisten Tutorials setzen Wissen voraus, das ich nicht habe.
 
-Die meisten Tech-Blogs sind von Entwicklern für Entwickler geschrieben. Das ist gut — aber es ist nicht das was ich gesucht habe.
+Also dokumentiere ich selbst, was ich baue. Während ich es baue. Mit allen Umwegen.
 
-Ich wollte wissen: Was kann ich als Nicht-Entwickler damit bauen? Wie weit komme ich? Was sind die Grenzen?
-
-Dieser Blog ist die Antwort auf diese Fragen — dokumentiert während ich sie herausfinde.
+Wenn dir das hilft: super. Wenn nicht: auch okay.
 
 ---
 
-## Was ich hier zeige
+## Was du hier findest
 
-Jeder Post auf diesem Blog hat dasselbe Muster:
+Jeder Post folgt demselben Aufbau:
 
-- **Das Projekt** — was wurde gebaut, warum, was bringt es
-- **Wie es funktioniert** — einfach erklärt, ohne Fachchinesisch
-- **Wie du es nachmachen kannst** — Schritt für Schritt, kopierfertig
+- **Das Projekt** — was ist es, wofür ist es gut
+- **Wie es funktioniert** — in normaler Sprache, ohne Fachchinesisch
+- **Zum Nachmachen** — Schritt für Schritt, kopierfertig
 
-Kein Marketing. Keine Theorie. Nur Projekte die ich selbst gebaut habe.
+Kein Marketing. Keine Theorie. Nur Sachen, die bei mir laufen.
 
 ---
 
-## Was dich hier erwartet
+## Was das Handwerk damit zu tun hat
 
-Ich komme aus dem Handwerk. Und das Handwerk hat mir eine Denke mitgegeben die sich auch im Umgang mit KI bewährt: erst verstehen was gebraucht wird, dann das richtige Werkzeug wählen, dann sauber ausführen.
+Als Tischler lernst du eine simple Reihenfolge: erst verstehen was gebraucht wird, dann das richtige Werkzeug wählen, dann sauber ausführen.
 
-Claude Code ist mein Werkzeug. Dieser Blog ist mein Meisterstück.
+Mit Claude Code ist es genauso. Nur dass das Werkzeug eben kein Hobel ist, sondern ein Terminal.
 
-Schau einfach in die Posts.
+Schau dich um. Die Posts sprechen für sich.

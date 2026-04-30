@@ -1,45 +1,43 @@
 ---
-title: "52 Years Old, Carpenter by Trade — and Now I Build AI Tools"
+title: "Carpenter, 52, building AI tools — without coding"
 date: 2026-04-26
 draft: false
-tags: ["claude-code", "meta", "about-me"]
-description: "Who I am, why this blog exists, and what to expect here."
+tags: ["claude-code", "meta", "about"]
+description: "Why a trained carpenter writes a blog about Claude Code — and what's in it for you."
 ---
 
-Quick intro: My name is Christian. Trained carpenter, 52 years old, Mac user for years, and for some time now I've been diving deep into AI.
+My terminal has been open longer than my email client for months now. A year ago I wouldn't have believed it.
 
-No computer science degree. No coding bootcamp. Just genuine curiosity and a terminal I have open a lot more often these days.
+I'm Christian, 52, a trained carpenter. No CS degree, no bootcamp. Still, I'm building my own little tools with Claude Code — and that's what this blog is about.
 
 ---
 
 ## Why this blog?
 
-I build things with Claude Code — and many of them are practical, useful, and not as hard to build as you might think. Yet online you'll barely find guides from someone who is **not a developer**.
+I spent a long time looking for guides that aren't written by developers for developers. They exist — but they're rare. Most tutorials assume knowledge I simply don't have.
 
-Most tech blogs are written by developers for developers. That's fine — but it's not what I was looking for.
+So I'm documenting what I build. While I'm building it. With every detour included.
 
-I wanted to know: what can I build as a non-developer? How far can I get? Where are the limits?
-
-This blog is the answer to those questions — documented as I figure them out.
+If it helps you: great. If not: also fine.
 
 ---
 
-## What I show here
+## What you'll find here
 
-Every post on this blog follows the same pattern:
+Every post follows the same structure:
 
-- **The project** — what was built, why, what it does
-- **How it works** — explained simply, no jargon
-- **How to replicate it** — step by step, ready to copy
+- **The project** — what it is, what it's good for
+- **How it works** — in plain language, no jargon
+- **How to copy it** — step by step, ready to paste
 
-No marketing. No theory. Just projects I built myself.
+No marketing. No theory. Just things that actually run on my machine.
 
 ---
 
-## What to expect
+## What carpentry has to do with it
 
-I come from the trades. And the trades gave me a way of thinking that also works well with AI: first understand what needs to be built, then choose the right tool, then execute cleanly.
+As a carpenter you learn a simple sequence: first understand what's needed, then pick the right tool, then do clean work.
 
-Claude Code is my tool. This blog is my masterpiece.
+It's the same with Claude Code. The tool just isn't a plane — it's a terminal.
 
-Just check out the posts.
+Take a look around. The posts speak for themselves.
