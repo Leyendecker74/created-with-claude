@@ -6,7 +6,7 @@ tags: ["claude-code", "meta", "about"]
 description: "Why a trained carpenter writes a blog about Claude Code — and what's in it for you."
 ---
 
-My terminal has been open longer than my email client for months now. I wouldn't have believed it a year ago — and my colleagues still think it's a bad joke.
+My terminal has been open longer than my email client for weeks now. I wouldn't have believed it a year ago — and my colleagues still think it's a bad joke.
 
 I'm Christian, 52, a trained carpenter. No CS degree, no bootcamp, no cousin who studied computer science. Still, I'm building my own little tools with Claude Code — and that's what this blog is about.
 
@@ -16,7 +16,7 @@ I'm Christian, 52, a trained carpenter. No CS degree, no bootcamp, no cousin who
 
 I spent a long time looking for guides that aren't written by developers for developers. They exist — but they're rare. Most tutorials assume knowledge I simply don't have.
 
-So I'm documenting what I build. While I'm building it. With every detour included — even the dead ends I'd rather not mention.
+So I'm documenting what I build. While I'm building it. With every detour included.
 
 If it helps you: great. If not: also fine.
 

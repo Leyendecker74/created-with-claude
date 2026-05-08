@@ -6,7 +6,7 @@ tags: ["claude-code", "meta", "über-mich"]
 description: "Warum ein gelernter Tischler einen Blog über Claude Code schreibt — und was du hier mitnehmen kannst."
 ---
 
-Mein Terminal ist seit Monaten länger offen als mein E-Mail-Programm. Das hätte ich vor einem Jahr nicht für möglich gehalten — und meine Kollegen halten es immer noch für einen schlechten Witz.
+Mein Terminal ist seit Wochen länger offen als mein E-Mail-Programm. Das hätte ich vor einem Jahr nicht für möglich gehalten — und meine Kollegen halten es immer noch für einen schlechten Witz.
 
 Ich heiße Christian, bin 52, gelernter Tischler. Kein Studium, kein Bootcamp, kein Cousin der Informatik studiert hat. Trotzdem baue ich inzwischen mit Claude Code eigene kleine Tools — und genau darum geht es hier.
 
@@ -16,7 +16,7 @@ Ich heiße Christian, bin 52, gelernter Tischler. Kein Studium, kein Bootcamp, k
 
 Ich habe lange nach Anleitungen gesucht, die nicht von Entwicklern für Entwickler geschrieben sind. Es gibt sie — aber wenige. Die meisten Tutorials setzen Wissen voraus, das ich schlicht nicht habe.
 
-Also dokumentiere ich selbst, was ich baue. Während ich es baue. Mit allen Umwegen inklusive der Sackgassen, die ich lieber verschwiegen hätte.
+Also dokumentiere ich selbst, was ich baue. Während ich es baue. Mit allen Umwegen.
 
 Wenn dir das hilft: super. Wenn nicht: auch okay.
 

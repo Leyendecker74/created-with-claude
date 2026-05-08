@@ -3,7 +3,7 @@ title: "Claude Code Masterclass: how I got started — and how you can too"
 date: 2026-04-10
 draft: false
 tags: ["claude-code", "masterclass", "installation", "beginner"]
-description: "Watched some free videos, made the all-in decision, spent two hours just trying things — and then it was clear: this is not a chatbot."
+description: "Watched some free videos, made the all-in decision, spent two hours just trying things — and then it was clear: this thing is massive."
 ---
 
 My colleagues thought I was learning to cook. No, I bought an online course about a terminal tool. Same level of confusion.
@@ -44,45 +44,27 @@ Doesn't matter. I keep building.
 
 ## Which version do you need?
 
-Claude Pro costs 20 euros a month — and that's it. No calculator, no surprise at the end of the month. You get Claude in the browser plus Claude Code with a generous usage limit.
+Claude Pro costs 20 euros a month — and that's it. No calculator, no surprise at the end of the month. You get Claude in the browser plus Claude Code.
 
 Who this makes sense for: anyone who wants to try things out without breaking the bank. Anyone who wants to just get started without fighting through billing models first. And anyone who — like me — prefers a fixed amount in their head over open invoices.
 
-My recommendation: start with Pro. If you eventually notice it's not enough anymore, you'll already know enough to take the next step.
+My recommendation: start with Pro — it gives you enough room to practice. Yes, you'll hit the limit every now and then, but at least the costs stay manageable.
 
 ---
 
 ## How to get started — Installation on Mac
 
-### Step 1 — Install Homebrew
+### Step 1 — Install Claude Code
 
-Homebrew is like an app store for the terminal. Open **Applications → Utilities → Terminal** and paste:
-
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-Takes a few minutes. Let it run.
-
-### Step 2 — Install Node.js
-
-Claude Code needs Node.js as its base.
+Open **Applications → Utilities → Terminal** and paste:
 
 ```bash
-brew install node
-node --version
-# Output should look something like: v22.x.x
+curl -fsSL https://claude.ai/install.sh | bash
 ```
 
-> **Pitfall:** Some Macs already have Node installed — but an old version. If the version number is below 18: `brew upgrade node`.
+No Homebrew, no Node.js — just run it and wait.
 
-### Step 3 — Install Claude Code
-
-```bash
-npm install -g @anthropic-ai/claude-code
-```
-
-### Step 4 — Start
+### Step 2 — Start
 
 ```bash
 claude
